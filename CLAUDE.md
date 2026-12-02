@@ -63,6 +63,14 @@ Step 3 (cut-over) started 2026-11-19 with the owner's go:
   - The 8pm check sends a message only when the 9pm forecast for the current configuration is above comfort high (it used to test the bedroom reading at 8pm), and the window messages say when the skylights also need opening.
   - Thermostat Control's notifications name the trigger without the doubled device name ("Skylights", "Master Bedroom Window").
   - `binary_sensor.forecast_cool` and `binary_sensor.forecast_comfortable` (once-a-day labels from the old YAML templates, recalculated at 1am) were removed from Thermostat Control's home-day, evening, night and away heat rules the same evening, with the owner's go. They had switched those rules off for days at a time (for example 2026-11-04 to 11-09). Heat now depends on mode, setpoint, outside temperature, and windows and skylights being closed.
+- **Old automations, 2026-11-20:** `automation.high_low_cool_day`, `automation.warm_day_high_low` and `automation.set_today_s_high_and_low_temperature_from_forecast` were deleted with the owner's go (the first two rewrote the comfort band from the once-a-day labels). Thermostat Control's messages use a `trigger_label` variable instead of the trigger's friendly name.
+- **Heat, then vent (2026-12-01).** The skylights opened at 11:45am on a bedroom reading 0.06 °F over comfort high, and again at 4:15pm, an hour after the furnace ran and lifted the bedroom to the limit. The owner called that inefficient. Home Climate Control was changed the same afternoon, on that complaint rather than an explicit go, and none of it has been seen working yet:
+  - Open only when the closed forecast peak is at least comfort high + 1 °F (was any amount over).
+  - During the day the bedroom must be more than 0.25 °F over comfort high (the sensor flickers by about 0.2 °F).
+  - Never open within 3 hours of the furnace running (`sensor.hvac_action` idle for 3 hours).
+  - Close once the closed forecast peak is within 0.5 °F of comfort high (was comfort low).
+  - To undo: restore `closed_peak > comfort_high`, `t_in <= comfort_high`, `closed_peak <= comfort_low`, and remove the `sensor.hvac_action` condition from the open rule.
+  - Still open: the open rule does not check that opening would help (the deployed `skylight_vent_alpha` is 0), and heating downstairs to 70 °F puts the bedroom near 71 °F, the venting limit.
 - The heat budget (`input_boolean.heat_budget`) stays off. The owner wants it on once the new forecasts are reasonably accurate; judge that from the daily review's scores.
 - The "Climate Forecast" dashboard view was repointed to the new sensors. No automation, script, helper or dashboard references a legacy forecast sensor any more.
 - The legacy YAML stays until the owner agrees to remove it. The integration's mass input is the legacy `sensor.indoor_thermal_mass_estimate`; clear that option (so it uses its own estimate) before the YAML is removed.
