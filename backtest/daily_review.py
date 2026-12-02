@@ -33,7 +33,9 @@ TUNABLE = {
     "solar_floor": (0.1, 0.2, 0.8),
     "solar_center_hour": (1, 11, 16),
     "uv_coeff": (0.02, 0.04, 0.13),
-    "skylight_vent_alpha": (0.005, 0.0, 0.03),
+    # Ceiling raised from 0.03 on 2026-12-01 with the owner's go: one open afternoon suggested
+    # about 0.07, which the old ceiling could not reach.
+    "skylight_vent_alpha": (0.005, 0.0, 0.1),
     "window_vent_alpha": (0.01, 0.0, 0.06),
 }
 # Evidence needed since the last change (owner, 2026-11-25: blocks of a few hours instead of
