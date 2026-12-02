@@ -10,5 +10,17 @@
   "uv": [0, 0, 0, 0, 0, 0, 0, 0, 0.2, 0.8, 1.875, 2.7, 2.975, 3, 2.5, 1.5, 0.55, 0.075, 0, 0, 0],
   "cloud": [0.977, 0.984, 0.953, 1.0, 0.994, 0.983, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.998, 0.996],
   "fan": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
-  "notes": "continues the 2026-11-29 closed overnight stretch with no break, split at 1am (owner's rule, 2026-11-22: an unbroken day counts on its own date): skylights closed and all three windows closed from 21:00 on 2026-11-29 to 21:00 on 2026-11-30 with no state change (closed since 12:07 on 2026-11-28); furnace idle for the whole window (last ran 06:00-06:06 on 2026-11-21); fan 0 W (unavailable for 64 seconds in total, before 22:25 on 2026-11-29); AC off (unavailable for 29 seconds in total); rain was reported for much of the window (rain_observed on until 21:07, 21:27-02:07, 02:27-02:37, 03:57-04:07, 09:07-09:57, 10:37-11:07, 15:27-15:37 and from 19:17; rain_possible on until 09:57, 10:37-11:07, 12:03-14:51, 15:27-15:37 and from 17:39), which does not affect a closed stretch; the hourly mean for the hour beginning 21:00 did not exist when the review ran, so end is 20"}
+  "notes": "continues the 2026-11-29 closed overnight stretch with no break, split at 1am (owner's rule, 2026-11-22: an unbroken day counts on its own date): skylights closed and all three windows closed from 21:00 on 2026-11-29 to 21:00 on 2026-11-30 with no state change (closed since 12:07 on 2026-11-28); furnace idle for the whole window (last ran 06:00-06:06 on 2026-11-21); fan 0 W (unavailable for 64 seconds in total, before 22:25 on 2026-11-29); AC off (unavailable for 29 seconds in total); rain was reported for much of the window (rain_observed on until 21:07, 21:27-02:07, 02:27-02:37, 03:57-04:07, 09:07-09:57, 10:37-11:07, 15:27-15:37 and from 19:17; rain_possible on until 09:57, 10:37-11:07, 12:03-14:51, 15:27-15:37 and from 17:39), which does not affect a closed stretch; the hourly mean for the hour beginning 21:00 did not exist when the review ran, so end is 20"},
+ {"label": "closed overnight",
+  "scenario": "closed",
+  "h0": 20,
+  "start": 21,
+  "end": 29,
+  "bed": [69.96, 70.16, 70.25, 70.24, 70.21, 70.22, 70.16, 70.16, 70.13, 70.01],
+  "mass": [69.5, 69.6, 69.7, 69.7, 69.7, 69.7, 69.7, 69.7, 69.7, 69.7],
+  "out": [57, 57, 57, 57, 56.25, 56, 56, 56, 56, 56],
+  "uv": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+  "cloud": [0.996, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0],
+  "fan": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+  "notes": "continues the closed day stretch above with no break: skylights closed from 12:07 on 2026-11-28 until they opened at 11:45 on 2026-12-01; all three windows closed, fan 0 W and AC off for the whole window (9pm 2026-11-30 to 9pm 2026-12-01); furnace heated 05:46-05:59, 07:14-07:21, 10:09-10:16 and 15:04-15:10 on 2026-12-01, so hours 5, 7, 10 and 15 are dropped; this stretch runs from 21:00 on 2026-11-30 to the 05:46 furnace start; not split at 1am because the stretch does not run on through the next day (it ends at a furnace run, as the 2026-11-20 overnight stretch did); its last hourly mean, the hour beginning 5am, includes the 05:46-05:59 furnace run; rain was reported (rain_observed on until 05:17 and 07:37-07:47, rain_possible on until 08:35), which does not affect a closed stretch"}
 ]

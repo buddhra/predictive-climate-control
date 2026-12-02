@@ -1,0 +1,14 @@
+[
+ {"label": "closed evening",
+  "scenario": "closed",
+  "h0": 16,
+  "start": 17,
+  "end": 20,
+  "bed": [70.8, 70.98, 71.06, 70.99, 70.99],
+  "mass": [70.4, 70.4, 70.5, 70.6, 70.6],
+  "out": [60.25, 60, 57.0, 56.0, 53.75],
+  "uv": [0.225, 0.1, 0.0, 0, 0],
+  "cloud": [0.984, 0.992, 0.992, 0.828, 0.848],
+  "fan": [0.0, 0.0, 0.0, 0.0, 0.0],
+  "notes": "cover.skylights read open 11:45-14:53 and 16:15-16:42 on 2026-12-01, then closed past 21:00; all three windows closed, fan 0 W and AC off for the whole window (9pm 2026-11-30 to 9pm 2026-12-01); furnace heated 05:46-05:59, 07:14-07:21, 10:09-10:16 and 15:04-15:10 on 2026-12-01, so hours 5, 7, 10 and 15 are dropped; no rain reported after 08:35; this stretch runs from the 16:42 close past 21:00, but the hourly mean for the hour beginning 21:00 did not exist when the review ran, so end is 20; the first value (hour beginning 16:00) includes the 27 minutes open; the skylights-open period 11:45-14:53 covers only two whole hours (12:00-14:00) and is not recorded"}
+]
