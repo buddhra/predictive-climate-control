@@ -108,7 +108,7 @@ Verified 2026-11-15 against the Home Assistant docs. The target instance runs 20
 - The repo needs a **`hacs.json`**; without it the Marketplace can install but not update.
 - A first install opens the setup flow without a restart. **Updates still need a restart.**
 - Custom repositories are checked for updates every 48 hours.
-- Without a GitHub release the Marketplace tracks the newest commit on `main` and shows commit IDs as versions, so every nightly data merge looked like an update. Release `v0.1.1` was published on 2026-12-03 with the owner's go. Publish a new release (and bump `manifest.json`) only when the integration's code changes. Not yet confirmed that the Marketplace then shows `0.1.1` and stops offering data-only merges.
+- Without a GitHub release the Marketplace tracks the newest commit on `main` and shows commit IDs as versions, so every nightly data merge looked like an update. The owner agreed on 2026-12-03 to use releases, starting with `v0.1.1`. Cloud sessions are not permitted to create releases, so the owner publishes them on GitHub; check the Releases page before assuming one exists. Publish a new release (and bump `manifest.json`) only when the integration's code changes. Not yet confirmed that the Marketplace then shows `0.1.1` and stops offering data-only merges.
 
 Not yet confirmed: whether an update check can be forced sooner, and whether the ha-mcp connector's HACS tool works with the Marketplace.
 
