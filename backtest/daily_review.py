@@ -35,7 +35,9 @@ TUNABLE = {
     "uv_coeff": (0.02, 0.04, 0.13),
     # Ceiling raised from 0.03 on 2026-12-01 with the owner's go: one open afternoon suggested
     # about 0.07, which the old ceiling could not reach.
-    "skylight_vent_alpha": (0.005, 0.0, 0.1),
+    # Step raised from 0.005 on 2026-12-03, also with the owner's go, so the value can get there
+    # in about four changes instead of fourteen.
+    "skylight_vent_alpha": (0.02, 0.0, 0.1),
     "window_vent_alpha": (0.01, 0.0, 0.06),
 }
 # Evidence needed since the last change (owner, 2026-11-25: blocks of a few hours instead of
