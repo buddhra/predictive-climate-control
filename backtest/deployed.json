@@ -1,10 +1,10 @@
 {
   "cutover": true,
-  "last_change": "2026-11-24",
+  "last_change": "2026-12-02",
   "values": {
-    "alpha_outdoor": 0.01,
+    "alpha_outdoor": 0.005,
     "alpha_mass_to_air": 0.0,
-    "solar_floor": 0.4,
+    "solar_floor": 0.3,
     "solar_center_hour": 16,
     "uv_coeff": 0.1,
     "skylight_vent_alpha": 0.0,
@@ -33,6 +33,18 @@
         "uv_coeff": 0.08,
         "skylight_vent_alpha": 0.005,
         "window_vent_alpha": 0.02
+      }
+    },
+    {
+      "until": "2026-12-02",
+      "values": {
+        "alpha_outdoor": 0.01,
+        "alpha_mass_to_air": 0.0,
+        "solar_floor": 0.4,
+        "solar_center_hour": 16,
+        "uv_coeff": 0.1,
+        "skylight_vent_alpha": 0.0,
+        "window_vent_alpha": 0.03
       }
     }
   ]
