@@ -1,0 +1,14 @@
+[
+ {"label": "closed afternoon",
+  "scenario": "closed",
+  "h0": 13,
+  "start": 14,
+  "end": 20,
+  "bed": [70.3, 70.46, 70.52, 70.51, 70.4, 70.28, 70.1, 69.94],
+  "mass": [69.5, 69.6, 69.7, 69.8, 69.9, 69.9, 69.9, 69.9],
+  "out": [57.5, 58, 58, 55.75, 50.5, 46.75, 46, 43.0],
+  "uv": [2.4, 1.8, 1.0, 0.225, 0.025, 0, 0, 0],
+  "cloud": [0.008, 0.004, 0.043, 0.074, 0.592, 0.912, 0.961, 1.0],
+  "fan": [0, 0, 0, 0, 0, 0, 0, 0],
+  "notes": "all three windows closed, cover.skylights read closed, fan 0 W and AC off for the whole window (9pm 2026-12-04 to 9pm 2026-12-05); furnace heated 09:02-09:17, 09:25-09:33, 09:51-09:57, 10:36-10:43, 11:46-11:53 and 13:29-13:35 on 2026-12-05, so hours 9, 10, 11 and 13 are dropped; rain_observed and rain_possible off throughout; this stretch runs from the 13:35 furnace stop past 21:00, but the hourly mean for the hour beginning 21:00 did not exist when the review ran, so end is 20; the first hourly mean (hour beginning 1pm) includes the 13:29-13:35 furnace run; the closed periods 09:57-10:36, 10:43-11:46 and 11:53-13:29 each cover less than three whole hours and are not recorded"}
+]
