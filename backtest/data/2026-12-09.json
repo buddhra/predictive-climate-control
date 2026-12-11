@@ -10,5 +10,17 @@
   "uv": [2.15, 2.225, 1.65, 0.95, 0.35, 0.05, 0, 0, 0],
   "cloud": [0, 0, 0, 0, 0, 0, 0, 0, 0],
   "fan": [0, 0, 0, 0, 0, 0, 0, 0, 0],
-  "notes": "all three windows closed, cover.skylights read closed, fan 0 W and AC off (climate entity unavailable for 6 seconds at 06:24) for the whole window (9pm 2026-12-08 to 9pm 2026-12-09); furnace heated 09:52-10:15, 10:22-10:29, 10:44-10:50, 11:17-11:23 and 12:08-12:14 on 2026-12-09, so hours 9, 10, 11 and 12 are dropped; rain_observed and rain_possible off throughout; this stretch runs from the 12:14 furnace stop past 21:00, but the hourly mean for the hour beginning 21:00 did not exist when the review ran, so end is 20; the first hourly mean (hour beginning noon) includes the 12:08-12:14 furnace run; the closed periods between the morning furnace runs, the longest 11:23-12:08, each cover less than three whole hours and are not recorded"}
+  "notes": "all three windows closed, cover.skylights read closed, fan 0 W and AC off (climate entity unavailable for 6 seconds at 06:24) for the whole window (9pm 2026-12-08 to 9pm 2026-12-09); furnace heated 09:52-10:15, 10:22-10:29, 10:44-10:50, 11:17-11:23 and 12:08-12:14 on 2026-12-09, so hours 9, 10, 11 and 12 are dropped; rain_observed and rain_possible off throughout; this stretch runs from the 12:14 furnace stop past 21:00, but the hourly mean for the hour beginning 21:00 did not exist when the review ran, so end is 20; the first hourly mean (hour beginning noon) includes the 12:08-12:14 furnace run; the closed periods between the morning furnace runs, the longest 11:23-12:08, each cover less than three whole hours and are not recorded"},
+ {"label": "closed overnight",
+  "scenario": "closed",
+  "h0": 20,
+  "start": 21,
+  "end": 31,
+  "bed": [70.63, 70.58, 70.64, 70.52, 70.37, 70.22, 69.94, 69.73, 69.41, 69.1, 68.76, 68.42],
+  "mass": [70.3, 70.3, 70.3, 70.3, 70.3, 70.3, 70.3, 70.3, 70.2, 70.1, 70, 69.9],
+  "out": [45.5, 45, 44, 43, 41.5, 39.75, 38.75, 38, 37.5, 37, 37, 36.5],
+  "uv": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+  "cloud": [0, 0, 0, 0, 0, 0, 0.084, 0.334, 0.328, 0.328, 0.328, 0.328],
+  "fan": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+  "notes": "all three windows closed, fan 0 W and AC off (climate entity unavailable for 2 seconds at 01:30) for the whole window (9pm 2026-12-09 to 9pm 2026-12-10); cover.skylights read closed except 16:00:00-17:02:36 on 2026-12-10, when Home Climate Control opened it; furnace heated 07:59-08:27, 08:35-08:42, 08:57-09:03, 09:15-09:20, 09:50-09:56, 10:36-10:42 and 11:27-11:34 on 2026-12-10, so hours 7, 8, 9, 10 and 11 are dropped; rain_observed and rain_possible off throughout; this stretch is recorded from 21:00 on 2026-12-09, the start of the review window (the furnace had been idle since 12:14 on 2026-12-09), and ends at the 07:59 furnace start; not split at 1am because the stretch does not run on through the next day (it ends at a furnace run, as the 2026-11-30 to 2026-12-08 overnight stretches did); the last hourly mean (hour beginning 7am) includes the first minute of the 07:59-08:27 furnace run"}
 ]

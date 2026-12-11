@@ -1,0 +1,14 @@
+[
+ {"label": "closed midday",
+  "scenario": "closed",
+  "h0": 11,
+  "start": 12,
+  "end": 16,
+  "bed": [70.36, 70.4, 70.66, 70.77, 70.84, 70.39],
+  "mass": [69.8, 69.9, 70, 70.1, 70.2, 70.3],
+  "out": [67.5, 68, 70, 71, 70.5, 67.75],
+  "uv": [2.125, 2.3, 2.4, 1.825, 1.125, 0.475],
+  "cloud": [0, 0, 0, 0, 0, 0],
+  "fan": [0, 0, 0, 0, 0, 0],
+  "notes": "all three windows closed, fan 0 W and AC off (climate entity unavailable for 2 seconds at 01:30) for the whole window (9pm 2026-12-09 to 9pm 2026-12-10); cover.skylights read closed except 16:00:00-17:02:36 on 2026-12-10, when Home Climate Control opened it; furnace heated 07:59-08:27, 08:35-08:42, 08:57-09:03, 09:15-09:20, 09:50-09:56, 10:36-10:42 and 11:27-11:34 on 2026-12-10, so hours 7, 8, 9, 10 and 11 are dropped; rain_observed and rain_possible off throughout; this stretch runs from the 11:34 furnace stop to the skylights opening at 16:00:00.65; the first hourly mean (hour beginning 11am) includes the 11:27-11:34 furnace run and the last (hour beginning 4pm) is the hour the skylights were open; the closed periods between the morning furnace runs, the longest 09:56-10:36 and 10:42-11:27, each cover less than three whole hours and are not recorded; the skylights-open period 16:00-17:02 covers less than three whole hours and is not recorded; the closed evening from the skylights closing at 17:02:36 to 21:00 covers three whole hours (18:00-21:00), but the hourly mean for the hour beginning 21:00 did not exist when the review ran and daily_review.py rejects it recorded as 18-20 (shorter than 3 hours), so it is not recorded"}
+]
