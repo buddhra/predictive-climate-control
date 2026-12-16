@@ -1,0 +1,16 @@
+[
+  {
+    "label": "skylights open afternoon",
+    "scenario": "skylights_open",
+    "h0": 13,
+    "start": 14,
+    "end": 17,
+    "bed": [71.38, 71.42, 71.42, 71.22, 70.96],
+    "mass": [70.8, 70.9, 71.0, 71.0, 71.0],
+    "out": [66.75, 67.0, 66.25, 63.75, 63.0],
+    "uv": [2.075, 1.475, 0.775, 0.225, 0.1],
+    "cloud": [0.578, 0.457, 0.396, 0.574, 0.633],
+    "fan": [0, 0, 0, 0, 0],
+    "notes": "cover.skylights read open 13:30:00-17:30:35 on 2026-12-15 (Home Climate Control) and closed otherwise, unavailable for 2 seconds at 03:02:16; living-room windows closed for the whole window (9pm 2026-12-14 to 9pm 2026-12-15); bedroom window open 23:08:17 on 2026-12-14 to 07:00:26 on 2026-12-15 (after a 1-second flap at 23:08:15) with the skylights closed, which matches no scenario; fan 0 W (unavailable for about a minute at 03:01:46 and under a second at 07:45:55) and AC off (climate entity unavailable for 5 seconds at 03:02:13) for the whole window; furnace heated 07:02-07:14, 07:23-07:30, 07:52-07:58, 08:43-08:50 and 10:22-10:29, so hours 7, 8 and 10 are dropped, and idle from 10:29 on; rain_observed and rain_possible off throughout; the first hourly mean (hour beginning 1pm) includes the 30 minutes before the skylights opened and the last (hour beginning 5pm) includes the 30 minutes after they closed; skylight_vent_alpha is 0, so the skylights-open forecast equals the closed one"
+  }
+]
