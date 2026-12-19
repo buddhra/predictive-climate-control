@@ -12,5 +12,19 @@
     "cloud": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
     "fan": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
     "notes": "skylights read closed for the whole window (9pm 2026-12-16 to 9pm 2026-12-17), no unavailable blips; all three windows closed throughout; fan 0 W and AC off throughout; rain_observed and rain_possible off throughout; furnace heated 07:47-08:04, 08:13-08:19, 08:37-08:43, 09:24-09:31 and 10:24-10:31, so hours 7 to 10 are dropped; starts after the 10:31 furnace stop, so the first hourly mean (hour beginning 10am) includes the 10:24-10:31 run; recorded to 8pm because the hourly mean for the hour beginning 9pm did not exist when the review ran"
+  },
+  {
+    "label": "closed overnight",
+    "scenario": "closed",
+    "h0": 20,
+    "start": 21,
+    "end": 27,
+    "bed": [70.7, 70.61, 70.64, 70.53, 70.57, 70.67, 70.7, 70.65],
+    "mass": [70.4, 70.4, 70.4, 70.4, 70.4, 70.4, 70.4, 70.4],
+    "out": [47.0, 46.0, 46, 47.0, 46.0, 45.0, 45.25, 46.25],
+    "uv": [0, 0, 0, 0, 0, 0, 0, 0],
+    "cloud": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "fan": [0, 0, 0, 0, 0, 0, 0, 0],
+    "notes": "all three windows closed for the whole window (9pm 2026-12-17 to 9pm 2026-12-18); fan 0 W and AC off (climate entity unavailable for 2 seconds at 04:12:35) throughout; rain_observed and rain_possible off throughout; furnace heated 08:01-08:12, 08:23-08:29 and 09:20-09:27, idle otherwise; cover.skylights read closed except open 03:45:00-05:00:00, 06:45:00-08:00:00 and from 16:00:00 to the end of the window, no unavailable blips; recorded from 9pm, the start of the window, to the skylights opening at 03:45; not split at 1am because it ends at 3:45am; the last hourly mean (hour beginning 3am) includes 15 minutes with the skylights open"
   }
 ]
