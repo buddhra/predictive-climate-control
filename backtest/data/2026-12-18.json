@@ -1,0 +1,30 @@
+[
+  {
+    "label": "closed day",
+    "scenario": "closed",
+    "h0": 9,
+    "start": 10,
+    "end": 16,
+    "bed": [70.5, 70.62, 70.69, 70.71, 70.94, 71.13, 71.26, 71.29],
+    "mass": [70.2, 70.2, 70.2, 70.2, 70.3, 70.4, 70.5, 70.6],
+    "out": [47.0, 54.5, 60.0, 63.5, 65.5, 67.25, 67.75, 65.5],
+    "uv": [0.35, 1.0, 1.775, 2.35, 2.4, 1.925, 1.2, 0.35],
+    "cloud": [0.016, 0.012, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "fan": [0, 0, 0, 0, 0, 0, 0, 0],
+    "notes": "all three windows closed for the whole window (9pm 2026-12-17 to 9pm 2026-12-18); fan 0 W and AC off (climate entity unavailable for 2 seconds at 04:12:35) throughout; rain_observed and rain_possible off throughout; furnace heated 08:01-08:12, 08:23-08:29 and 09:20-09:27, idle otherwise; cover.skylights read closed except open 03:45:00-05:00:00, 06:45:00-08:00:00 and from 16:00:00 to the end of the window, no unavailable blips; starts after the 09:27 furnace stop, so the first hourly mean (hour beginning 9am) includes the 09:20-09:27 run; ends at the skylights opening at 16:00:00, so the last hourly mean (hour beginning 4pm) is skylights-open time"
+  },
+  {
+    "label": "skylights open evening",
+    "scenario": "skylights_open",
+    "h0": 16,
+    "start": 17,
+    "end": 20,
+    "bed": [71.29, 71.74, 72.04, 72.03, 72.0],
+    "mass": [70.6, 70.7, 70.8, 70.9, 71.0],
+    "out": [65.5, 59.5, 53.0, 49.5, 47.5],
+    "uv": [0.35, 0.05, 0, 0, 0],
+    "cloud": [0.0, 0.023, 0.035, 0.082, 0.383],
+    "fan": [0, 0, 0, 0, 0],
+    "notes": "all three windows closed for the whole window (9pm 2026-12-17 to 9pm 2026-12-18); fan 0 W and AC off (climate entity unavailable for 2 seconds at 04:12:35) throughout; rain_observed and rain_possible off throughout; furnace heated 08:01-08:12, 08:23-08:29 and 09:20-09:27, idle otherwise; cover.skylights read closed except open 03:45:00-05:00:00, 06:45:00-08:00:00 and from 16:00:00 to the end of the window, no unavailable blips; the skylights opened at 16:00:00.6, so the first whole hour starts at 5pm and the first hourly mean (hour beginning 4pm) is the opening hour; recorded to 8pm because the hourly mean for the hour beginning 9pm did not exist when the review ran; skylight_vent_alpha is 0, so the skylights-open forecast equals the closed one"
+  }
+]
