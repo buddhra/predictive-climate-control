@@ -1,0 +1,16 @@
+[
+  {
+    "label": "closed afternoon",
+    "scenario": "closed",
+    "h0": 11,
+    "start": 12,
+    "end": 17,
+    "bed": [70.86, 70.91, 71.06, 71.07, 71.28, 71.43, 71.57],
+    "mass": [70.9, 70.9, 70.9, 70.9, 70.9, 71.0, 71.1],
+    "out": [66.0, 69.25, 71.5, 72, 71.25, 67.25, 59.25],
+    "uv": [2.125, 2.45, 2.275, 1.6, 0.875, 0.325, 0.05],
+    "cloud": [0.0, 0.0, 0.0, 0.0, 0.035, 0.123, 0.084],
+    "fan": [0, 0, 0, 0, 0, 0, 0],
+    "notes": "all three windows closed for the whole window (9pm 2026-12-18 to 9pm 2026-12-19); fan 0 W and AC off throughout; rain_observed and rain_possible off throughout; furnace heated 02:09-02:10, 07:31-07:43, 07:57-08:03, 09:20-09:26 and 11:00-11:07, idle otherwise; cover.skylights read closed 02:08:52-05:15:00 (unavailable 02:10:59-02:11:40 and for under a second at 02:26:44), open 05:15:00-07:30:00, closed 07:30:00-17:00:00, open 17:00:00-20:00:00, closed from 20:00:00; starts after the 11:07 furnace stop, so the first hourly mean (hour beginning 11am) includes the 11:00-11:07 run; ends at the skylights opening at 17:00:00.6, so the last hourly mean (hour beginning 5pm) is skylights-open time"
+  }
+]
