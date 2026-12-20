@@ -26,5 +26,19 @@
     "cloud": [0.0, 0.023, 0.035, 0.082, 0.383],
     "fan": [0, 0, 0, 0, 0],
     "notes": "all three windows closed for the whole window (9pm 2026-12-17 to 9pm 2026-12-18); fan 0 W and AC off (climate entity unavailable for 2 seconds at 04:12:35) throughout; rain_observed and rain_possible off throughout; furnace heated 08:01-08:12, 08:23-08:29 and 09:20-09:27, idle otherwise; cover.skylights read closed except open 03:45:00-05:00:00, 06:45:00-08:00:00 and from 16:00:00 to the end of the window, no unavailable blips; the skylights opened at 16:00:00.6, so the first whole hour starts at 5pm and the first hourly mean (hour beginning 4pm) is the opening hour; recorded to 8pm because the hourly mean for the hour beginning 9pm did not exist when the review ran; skylight_vent_alpha is 0, so the skylights-open forecast equals the closed one"
+  },
+  {
+    "label": "skylights open overnight",
+    "scenario": "skylights_open",
+    "h0": 20,
+    "start": 21,
+    "end": 26,
+    "bed": [72.0, 71.96, 71.61, 71.5, 71.58, 71.55, 71.42],
+    "mass": [71.0, 71.1, 71.2, 71.2, 71.2, 71.2, 71.2],
+    "out": [47.5, 47, 46.5, 45.5, 44.5, 43.5, 43.5],
+    "uv": [0, 0, 0, 0, 0, 0, 0],
+    "cloud": [0.383, 0.754, 0.746, 0.41, 0.211, 0.117, 0.062],
+    "fan": [0, 0, 0, 0, 0, 0, 0],
+    "notes": "continues the skylights-open evening stretch (open since 16:00:00 on 2026-12-18); recorded from 9pm, the start of the review window; all three windows closed, fan 0 W and AC off throughout; rain_observed and rain_possible off throughout; furnace idle until 02:09; cover.skylights read open until it closed at 02:08:52, so the last hourly mean (hour beginning 2am) includes 51 minutes closed and the 02:09-02:10 furnace run; not split at 1am, as it ends before daytime; skylight_vent_alpha is 0, so the skylights-open forecast equals the closed one"
   }
 ]
