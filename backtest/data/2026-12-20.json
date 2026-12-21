@@ -1,0 +1,16 @@
+[
+  {
+    "label": "closed afternoon",
+    "scenario": "closed",
+    "h0": 11,
+    "start": 12,
+    "end": 19,
+    "bed": [70.49, 70.51, 70.67, 70.71, 70.84, 70.88, 70.97, 71.16, 71.27],
+    "mass": [69.9, 70.0, 70.1, 70.2, 70.2, 70.3, 70.4, 70.5, 70.6],
+    "out": [64.0, 66.25, 66.5, 64.75, 63.25, 60.5, 58.75, 57.5, 56],
+    "uv": [1.7, 2.45, 2.5, 2.0, 1.2, 0.5, 0.15, 0, 0],
+    "cloud": [0.344, 0.457, 0.502, 0.367, 0.619, 0.953, 0.914, 0.709, 0.564],
+    "fan": [0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "notes": "all three windows read closed and cover.skylights read closed for the whole window (9pm 2026-12-19 to 9pm 2026-12-20), no unavailable blips; AC off (climate entity unavailable for 2 seconds at 23:57:09); furnace heated 06:54-07:10, 07:22-07:29, 08:02-08:09, 08:52-08:59, 09:50-09:56 and 10:58-11:05, idle otherwise; fan above 10 W 21:20:17-21:52:51 (2026-12-19) and from 20:08:03 (2026-12-20) with the bedroom window sensor reading closed, matching no scenario; the bedroom fell about 0.18 F a minute while it ran (70.52 to 65.12 by 21:52 on 12-19, 71.24 to 67.28 by 21:00 on 12-20); rain_possible on 11:45:59-16:40:59 and from 19:46:11, rain_observed on from 19:46:11 (closed scenario, so not dropped); starts after the 11:05 furnace stop, so the first hourly mean (hour beginning 11am) includes the 10:58-11:05 run; the closed configuration lasted to 20:08:03, but the hour beginning 8pm (mean 69.52) is mostly fan time, so the stretch is recorded to 7pm (end 19)"
+  }
+]
