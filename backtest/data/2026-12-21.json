@@ -1,0 +1,16 @@
+[
+  {
+    "label": "closed evening",
+    "scenario": "closed",
+    "h0": 15,
+    "start": 16,
+    "end": 20,
+    "bed": [70.89, 71.07, 70.88, 70.88, 70.73, 70.45],
+    "mass": [70.4, 70.5, 70.6, 70.6, 70.6, 70.6],
+    "out": [53, 52.5, 50.5, 46.75, 44.5, 44],
+    "uv": [1.0, 0.4, 0.1, 0, 0, 0],
+    "cloud": [0.164, 0.152, 0.149, 0.037, 0.025, 0.029],
+    "fan": [0, 0, 0, 0, 0, 0],
+    "notes": "cover.skylights read closed for the whole window (9pm 2026-12-20 to 9pm 2026-12-21), no unavailable blips; both living room windows read closed throughout; bedroom window sensor read closed except 10:56:39-13:57:12 (flapping for the last 10 seconds); AC off (climate entity unavailable for 2 seconds at 19:42:05); furnace heated 07:11-07:21, 07:46-07:52, 09:07-09:13, 10:38-10:45, 13:58-14:05 and 15:51-15:57, idle otherwise; fan above 10 W from 20:08:03 (2026-12-20) to 22:07:29 with the bedroom window sensor reading closed, matching no scenario, and 0 W after that; rain_possible on until 23:46:14, 03:06:15-08:24:59, 08:26:29-08:46:29 and 09:26:32-10:26:33 (closed scenario, so not dropped); starts after the 15:57 furnace stop, so the first hourly mean (hour beginning 3pm) includes the 15:51-15:57 run; the closed configuration lasted to 21:00, recorded to 8pm (end 20) because the hourly mean for the hour beginning 9pm did not exist when the review ran"
+  }
+]
