@@ -12,5 +12,19 @@
     "cloud": [0.164, 0.152, 0.149, 0.037, 0.025, 0.029],
     "fan": [0, 0, 0, 0, 0, 0],
     "notes": "cover.skylights read closed for the whole window (9pm 2026-12-20 to 9pm 2026-12-21), no unavailable blips; both living room windows read closed throughout; bedroom window sensor read closed except 10:56:39-13:57:12 (flapping for the last 10 seconds); AC off (climate entity unavailable for 2 seconds at 19:42:05); furnace heated 07:11-07:21, 07:46-07:52, 09:07-09:13, 10:38-10:45, 13:58-14:05 and 15:51-15:57, idle otherwise; fan above 10 W from 20:08:03 (2026-12-20) to 22:07:29 with the bedroom window sensor reading closed, matching no scenario, and 0 W after that; rain_possible on until 23:46:14, 03:06:15-08:24:59, 08:26:29-08:46:29 and 09:26:32-10:26:33 (closed scenario, so not dropped); starts after the 15:57 furnace stop, so the first hourly mean (hour beginning 3pm) includes the 15:51-15:57 run; the closed configuration lasted to 21:00, recorded to 8pm (end 20) because the hourly mean for the hour beginning 9pm did not exist when the review ran"
+  },
+  {
+    "label": "closed overnight",
+    "scenario": "closed",
+    "h0": 20,
+    "start": 21,
+    "end": 31,
+    "bed": [70.45, 70.36, 70.34, 70.19, 70.05, 69.83, 69.61, 69.39, 69.12, 68.87, 68.61, 68.91],
+    "mass": [70.6, 70.6, 70.6, 70.6, 70.6, 70.5, 70.4, 70.3, 70.2, 70.1, 70, 69.9],
+    "out": [44, 43.25, 41.5, 39.5, 39, 39, 38.25, 38, 38, 38, 37.25, 36.25],
+    "uv": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "cloud": [0.029, 0.014, 0.002, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "fan": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "notes": "cover.skylights read closed for the whole window (9pm 2026-12-21 to 9pm 2026-12-22), unavailable for 40 seconds at 02:11:02; all three windows read closed throughout; fan 0 W and AC off throughout; rain_observed and rain_possible off throughout; furnace heated 07:10-07:34, 07:44-07:51, 08:15-08:21, 08:53-09:00, 09:38-09:44, 10:29-10:35, 11:21-11:27, 12:43-12:49, 14:11-14:17 and 15:53:02-16:00:02, idle otherwise; recorded from 9pm, the start of the window; not split at 1am, because it ends at the 07:10 furnace start (as on earlier nights); the last hourly mean, the hour beginning 7am, includes the 07:10-07:34 and 07:44-07:51 runs"
   }
 ]
