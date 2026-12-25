@@ -1,0 +1,16 @@
+[
+  {
+    "label": "closed overnight",
+    "scenario": "closed",
+    "h0": 23,
+    "start": 24,
+    "end": 31,
+    "bed": [68.96, 69.1, 69.03, 68.86, 68.59, 68.28, 67.93, 67.56, 67.6],
+    "mass": [70.2, 70.1, 70, 69.9, 69.8, 69.7, 69.5, 69.3, 69.1],
+    "out": [30.5, 29.5, 29, 29.5, 30, 30.5, 32.5, 34.75, 35.75],
+    "uv": [0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "cloud": [0.84, 0.824, 0.863, 0.856, 0.824, 0.723, 0.418, 0.767, 0.988],
+    "fan": [0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "notes": "cover.skylights and all three windows read closed for the whole window (9pm 2026-12-23 to 9pm 2026-12-24); fan above 10 W 21:10:07-22:01:41 with the bedroom window sensor reading closed, matching no scenario (the bedroom fell from 71.42 to 66.92 while it ran), then 0 W, with short unavailable blips at 00:01-00:02 and 06:28-06:39 (longest 63 seconds); AC off (climate entity unavailable in blips between 03:01 and 06:40, longest 3 minutes); rain_observed and rain_possible off throughout; furnace idle from 21:00 until 07:24:02, then heated 07:24-07:56 and in short runs until 17:49; starts at midnight with h0 23, the first top of the hour whose preceding hourly mean is free of fan time (as on 2026-12-20); not split at 1am, as it ends at the 07:24 furnace start; its last hourly mean, the hour beginning 7am, includes the 07:24-07:56 run"
+  }
+]
