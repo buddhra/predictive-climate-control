@@ -1,0 +1,30 @@
+[
+  {
+    "label": "skylights open before dawn",
+    "scenario": "skylights_open",
+    "h0": 3,
+    "start": 4,
+    "end": 7,
+    "bed": [70.72, 70.5, 70.35, 70.12, 69.97],
+    "mass": [70.4, 70.4, 70.4, 70.4, 70.4],
+    "out": [49.5, 47.5, 46.25, 44.5, 44],
+    "uv": [0, 0, 0, 0, 0],
+    "cloud": [0.022, 0.398, 0.76, 0.836, 0.836],
+    "fan": [0, 0, 0, 0, 0],
+    "notes": "window 9pm 2026-12-26 to 9pm 2026-12-27: all three windows read closed; fan 0 W until 20:46:28, then 42-46 W to the end; AC off throughout; cover.skylights read closed except open 03:00:00.6-07:30:00.6, no unavailable blips; furnace heated 08:20-08:32, 08:44-08:51, 09:41-09:47, 11:42-11:50, 16:16-16:24, 16:44-16:50 and 18:31-18:37, idle otherwise; rain_possible on to 23:08, rain_observed on to 21:03 and 22:23-22:33 on 2026-12-26; the skylights opened at 03:00:00.6, so the first whole hour starts at 4am and the first hourly mean (hour beginning 3am) is the opening hour; the last hourly mean (hour beginning 7am) includes 30 minutes closed; skylight_vent_alpha is 0, so the skylights-open forecast equals the closed one"
+  },
+  {
+    "label": "closed afternoon",
+    "scenario": "closed",
+    "h0": 11,
+    "start": 12,
+    "end": 16,
+    "bed": [70.44, 70.97, 71.08, 71.03, 71.09, 71.42],
+    "mass": [70.4, 70.4, 70.5, 70.6, 70.6, 70.6],
+    "out": [59.0, 64.0, 66.0, 67.0, 67, 65.0],
+    "uv": [1.6, 2.3, 2.5, 2.2, 1.5, 0.7],
+    "cloud": [0.023, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "fan": [0, 0, 0, 0, 0, 0],
+    "notes": "window 9pm 2026-12-26 to 9pm 2026-12-27: all three windows read closed; fan 0 W until 20:46:28, then 42-46 W to the end; AC off throughout; cover.skylights read closed except open 03:00:00.6-07:30:00.6, no unavailable blips; furnace heated 08:20-08:32, 08:44-08:51, 09:41-09:47, 11:42-11:50, 16:16-16:24, 16:44-16:50 and 18:31-18:37, idle otherwise; rain_possible on to 23:08, rain_observed on to 21:03 and 22:23-22:33 on 2026-12-26; starts after the 11:50 furnace stop, so the first hourly mean (hour beginning 11am) includes the 11:42-11:50 run; ends before the 16:16 furnace start, so the last hourly mean (hour beginning 4pm) includes the 16:16-16:24 and 16:44-16:50 runs"
+  }
+]
