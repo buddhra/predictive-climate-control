@@ -26,5 +26,19 @@
     "cloud": [0.023, 0.0, 0.0, 0.0, 0.0, 0.0],
     "fan": [0, 0, 0, 0, 0, 0],
     "notes": "window 9pm 2026-12-26 to 9pm 2026-12-27: all three windows read closed; fan 0 W until 20:46:28, then 42-46 W to the end; AC off throughout; cover.skylights read closed except open 03:00:00.6-07:30:00.6, no unavailable blips; furnace heated 08:20-08:32, 08:44-08:51, 09:41-09:47, 11:42-11:50, 16:16-16:24, 16:44-16:50 and 18:31-18:37, idle otherwise; rain_possible on to 23:08, rain_observed on to 21:03 and 22:23-22:33 on 2026-12-26; starts after the 11:50 furnace stop, so the first hourly mean (hour beginning 11am) includes the 11:42-11:50 run; ends before the 16:16 furnace start, so the last hourly mean (hour beginning 4pm) includes the 16:16-16:24 and 16:44-16:50 runs"
+  },
+  {
+    "label": "closed overnight",
+    "scenario": "closed",
+    "h0": 23,
+    "start": 24,
+    "end": 31,
+    "bed": [69.25, 69.68, 69.81, 69.84, 69.8, 69.64, 69.49, 69.29, 69.51],
+    "mass": [70.2, 70.1, 70.1, 70.1, 70.1, 70.1, 70.1, 70.0, 69.9],
+    "out": [46.75, 45.75, 44.75, 44, 43.75, 43, 43.5, 45.25, 46.5],
+    "uv": [0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "cloud": [0.807, 0.808, 0.797, 0.801, 0.814, 0.836, 0.881, 0.861, 0.836],
+    "fan": [0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "notes": "window 9pm 2026-12-27 to 9pm 2026-12-28: cover.skylights read closed throughout (unavailable 3 seconds at 18:01); furnace heated 07:21-07:37, 07:48-07:55, 08:20-08:26, 09:04-09:11, 09:55-09:58, 11:24-11:32 and 12:45-12:52, idle otherwise; fan 42 W to 22:09:11, then 0 W until 20:12:47; AC off throughout; rain_possible on from 14:28; window state read from the sensors installed at the time, now binary_sensor.master_bedroom_window_sensor_old_window and binary_sensor.living_room_right_window_old, both off, and living_room_left_window off; the entity IDs in the runbook now belong to replacement sensors, whose earlier 'on' readings are from before they were installed; the old bedroom sensor's last change was 2026-12-21 13:57 and it may have missed openings since; starts at midnight with h0 23, so that no hourly mean includes fan time (as on 2026-12-20 and 2026-12-23); the bedroom recovered from 65.12 at 22:10 to 69.6 by 23:47 with 45-47 F outside, consistent with the window being closed; not split at 1am, as it ends at the 07:21 furnace start; its last hourly mean (hour beginning 7am) includes the 07:21-07:37 and 07:48-07:55 runs"
   }
 ]
