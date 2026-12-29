@@ -1,0 +1,16 @@
+[
+  {
+    "label": "closed afternoon",
+    "scenario": "closed",
+    "h0": 12,
+    "start": 13,
+    "end": 16,
+    "bed": [70.62, 70.84, 70.89, 71.0, 70.69],
+    "mass": [70.0, 70.1, 70.2, 70.3, 70.4],
+    "out": [62.0, 62.5, 61.5, 60.0, 57.5],
+    "uv": [1.95, 1.9, 1.5, 0.9, 0.4],
+    "cloud": [0.957, 0.98, 0.742, 0.652, 0.902],
+    "fan": [0, 0, 0, 0, 0],
+    "notes": "window 9pm 2026-12-27 to 9pm 2026-12-28: cover.skylights read closed throughout (unavailable 3 seconds at 18:01); furnace heated 07:21-07:37, 07:48-07:55, 08:20-08:26, 09:04-09:11, 09:55-09:58, 11:24-11:32 and 12:45-12:52, idle otherwise; fan 42 W to 22:09:11, then 0 W until 20:12:47; AC off throughout; rain_possible on from 14:28; window state read from the sensors installed at the time, now binary_sensor.master_bedroom_window_sensor_old_window and binary_sensor.living_room_right_window_old, both off, and living_room_left_window off; the entity IDs in the runbook now belong to replacement sensors, whose earlier 'on' readings are from before they were installed; the old bedroom sensor's last change was 2026-12-21 13:57 and it may have missed openings since; starts after the 12:52 furnace stop, so its first hourly mean (hour beginning noon) includes the 12:45-12:52 run; cut at 4pm because the bedroom dipped from 70.88 to 70.52 between 15:52 and 16:21 and recovered by 16:56, which the suspect old window sensor cannot explain; its last hourly mean (hour beginning 4pm) includes that dip"
+  }
+]
