@@ -12,5 +12,19 @@
     "cloud": [0.957, 0.98, 0.742, 0.652, 0.902],
     "fan": [0, 0, 0, 0, 0],
     "notes": "window 9pm 2026-12-27 to 9pm 2026-12-28: cover.skylights read closed throughout (unavailable 3 seconds at 18:01); furnace heated 07:21-07:37, 07:48-07:55, 08:20-08:26, 09:04-09:11, 09:55-09:58, 11:24-11:32 and 12:45-12:52, idle otherwise; fan 42 W to 22:09:11, then 0 W until 20:12:47; AC off throughout; rain_possible on from 14:28; window state read from the sensors installed at the time, now binary_sensor.master_bedroom_window_sensor_old_window and binary_sensor.living_room_right_window_old, both off, and living_room_left_window off; the entity IDs in the runbook now belong to replacement sensors, whose earlier 'on' readings are from before they were installed; the old bedroom sensor's last change was 2026-12-21 13:57 and it may have missed openings since; starts after the 12:52 furnace stop, so its first hourly mean (hour beginning noon) includes the 12:45-12:52 run; cut at 4pm because the bedroom dipped from 70.88 to 70.52 between 15:52 and 16:21 and recovered by 16:56, which the suspect old window sensor cannot explain; its last hourly mean (hour beginning 4pm) includes that dip"
+  },
+  {
+    "label": "closed overnight",
+    "scenario": "closed",
+    "h0": 23,
+    "start": 24,
+    "end": 31,
+    "bed": [68.62, 69.0, 69.28, 69.39, 69.44, 69.44, 69.35, 69.29, 69.13],
+    "mass": [69.5, 69.4, 69.4, 69.4, 69.4, 69.4, 69.4, 69.4, 69.4],
+    "out": [47.25, 47, 46.25, 46, 45.25, 45, 45, 44.25, 44.75],
+    "uv": [0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "cloud": [0.301, 0.826, 0.994, 0.992, 0.998, 1.0, 1.0, 0.994, 0.992],
+    "fan": [0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "notes": "window 9pm 2026-12-28 to 9pm 2026-12-29: cover.skylights read closed throughout, no unavailable blips; bedroom window open to 22:01:08, then closed until 08:37:38; fan 42 W to 22:01:00, then 0 W until 20:12:39; AC off throughout; furnace idle until 08:31:02; rain_possible on and off overnight (closed stretch, so not relevant); living_room_right_window closed until 07:59:59; living_room_left_window was replaced about 08:16 on 2026-12-29 and has no earlier history, so the old sensor, binary_sensor.living_room_left_window_old, was used: off throughout; starts at midnight with h0 23, so that no hourly mean includes fan time (as on 2026-12-20, 2026-12-23 and 2026-12-27); the bedroom was still recovering from the fan (65.30 at 21:59, 68.90 at 23:53); ends at 7am because the living room right window opened at 07:59:59, so its last hourly mean (hour beginning 7am) is clean to within a second; not split at 1am, as it ends before daytime"
   }
 ]
