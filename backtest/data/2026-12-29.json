@@ -1,0 +1,16 @@
+[
+  {
+    "label": "closed overnight",
+    "scenario": "closed",
+    "h0": 23,
+    "start": 24,
+    "end": 31,
+    "bed": [68.25, 68.67, 68.87, 69.0, 69.08, 69.18, 69.25, 69.26, 69.7],
+    "mass": [69.2, 69.1, 69.1, 69.1, 69.1, 69.1, 69.1, 69.1, 69.1],
+    "out": [54, 54.25, 55.25, 56.25, 57, 57, 57.25, 57.75, 57],
+    "uv": [0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "cloud": [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0],
+    "fan": [0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "notes": "window 9pm 2026-12-29 to 9pm 2026-12-30: cover.skylights read closed throughout (unavailable 40 seconds at 02:05:06); bedroom window open to 22:04:17, open 26 seconds at 07:26:22, open from 19:57:26; living room windows closed throughout; furnace heated 07:13-07:25 and 08:08-08:15, idle otherwise; fan about 42 W to 22:04:11, then 0 W until 19:57:39; AC off throughout; rain_possible on throughout (closed stretch, so not relevant); starts at midnight with h0 23, so that no hourly mean includes fan time (as on earlier fan evenings); the bedroom was still recovering from the fan when the stretch began; ends at 7am, so its last hourly mean (hour beginning 7am) includes the 07:13-07:25 furnace run; not split at 1am, as it ends before daytime"
+  }
+]
