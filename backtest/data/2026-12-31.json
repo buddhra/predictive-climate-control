@@ -1,0 +1,30 @@
+[
+  {
+    "label": "closed morning",
+    "scenario": "closed",
+    "h0": 7,
+    "start": 8,
+    "end": 12,
+    "bed": [70.88, 71.14, 70.97, 70.88, 70.85, 70.75],
+    "mass": [70.4, 70.5, 70.6, 70.6, 70.6, 70.6],
+    "out": [55, 55, 55.75, 56, 56, 55.25],
+    "uv": [0, 0.15, 0.5, 1.12, 1.82, 2.15],
+    "cloud": [1.0, 1.0, 1.0, 1.0, 1.0, 1.0],
+    "fan": [0, 0, 0, 0, 0, 0],
+    "notes": "window 9pm 2026-12-30 to 9pm 2026-12-31: cover.skylights read closed throughout (no unavailable blips); bedroom window open to 21:56:57, closed from then on; living room windows closed throughout; furnace heated 07:50-07:57 and 12:52-12:58, idle otherwise; fan about 42 W to 21:56:51, then 0 W; AC off throughout; rain_possible on for much of the window (closed stretch, so not relevant); starts after the 07:57 furnace stop, so its first hourly mean (hour beginning 7am) includes the 07:50-07:57 run; ends at noon, so its last hourly mean (hour beginning noon) includes the 12:52-12:58 run"
+  },
+  {
+    "label": "closed afternoon and evening",
+    "scenario": "closed",
+    "h0": 12,
+    "start": 13,
+    "end": 20,
+    "bed": [70.75, 71.03, 71.19, 71.24, 71.2, 71.03, 71.22, 71.22, 71.18],
+    "mass": [70.6, 70.6, 70.6, 70.7, 70.8, 70.8, 70.8, 70.8, 70.8],
+    "out": [55.25, 57.25, 58.75, 59, 57.5, 54.75, 53.25, 50.75, 50],
+    "uv": [2.15, 2.05, 1.48, 0.78, 0.3, 0.05, 0, 0, 0],
+    "cloud": [1.0, 0.91, 0.87, 0.96, 0.98, 0.99, 0.97, 0.98, 0.99],
+    "fan": [0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "notes": "window 9pm 2026-12-30 to 9pm 2026-12-31: cover.skylights read closed throughout (no unavailable blips); bedroom window open to 21:56:57, closed from then on; living room windows closed throughout; furnace heated 07:50-07:57 and 12:52-12:58, idle otherwise; fan about 42 W to 21:56:51, then 0 W; AC off throughout; rain_possible on for much of the window (closed stretch, so not relevant); starts after the 12:58 furnace stop, so its first hourly mean (hour beginning noon) includes the 12:52-12:58 run; still closed at 9pm, but recorded to 8pm because the hourly mean for the hour beginning 9pm did not exist when the review ran"
+  }
+]

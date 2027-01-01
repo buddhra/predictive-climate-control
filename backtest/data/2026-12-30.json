@@ -12,5 +12,19 @@
     "cloud": [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0],
     "fan": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1.7],
     "notes": "window 9pm 2026-12-29 to 9pm 2026-12-30: cover.skylights read closed throughout (unavailable 40 seconds at 02:05:06); bedroom window open to 22:04:17, open 26 seconds at 07:26:22, open from 19:57:26; living room windows closed throughout; furnace heated 07:13-07:25 and 08:08-08:15, idle otherwise; fan about 42 W to 22:04:11, then 0 W until 19:57:39; AC off throughout; rain_possible on throughout (closed stretch, so not relevant); starts after the 08:15 furnace stop, so its first hourly mean (hour beginning 8am) includes the 08:08-08:15 run; ends at 7pm, so its last hourly mean (hour beginning 7pm) includes the window and fan from 19:57"
+  },
+  {
+    "label": "closed overnight",
+    "scenario": "closed",
+    "h0": 22,
+    "start": 23,
+    "end": 31,
+    "bed": [70.18, 70.45, 70.65, 70.79, 70.88, 70.89, 70.88, 70.88, 70.88, 70.88],
+    "mass": [70.3, 70.3, 70.3, 70.3, 70.4, 70.4, 70.4, 70.4, 70.4, 70.4],
+    "out": [54, 54, 54, 56, 55, 56, 55, 54, 54.75, 55],
+    "uv": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "cloud": [0.99, 0.99, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0],
+    "fan": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    "notes": "window 9pm 2026-12-30 to 9pm 2026-12-31: cover.skylights read closed throughout (no unavailable blips); bedroom window open to 21:56:57, closed from then on; living room windows closed throughout; furnace heated 07:50-07:57 and 12:52-12:58, idle otherwise; fan about 42 W to 21:56:51, then 0 W; AC off throughout; rain_possible on for much of the window (closed stretch, so not relevant); starts at 11pm with h0 22, so that no hourly mean includes fan time; the bedroom was still recovering from the fan when the stretch began; ends at 7am, so its last hourly mean (hour beginning 7am) includes the 07:50-07:57 furnace run; not split at 1am, as it ends before daytime"
   }
 ]
